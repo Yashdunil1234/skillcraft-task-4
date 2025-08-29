@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <div class="sidebar">
+    <h2>📂 Lists</h2>
+    <div class="list-input">
+      <input type="text" id="newListName" placeholder="New list name...">
+      <button onclick="addList()">Add</button>
+    </div>
+    <div id="lists" class="lists"></div>
+  </div>
+
+  <div class="main">
+    <div class="task-header">
+      <h2 id="currentListTitle">Select a List</h2>
+      <select class="filter" onchange="setFilter(this.value)">
+        <option value="all">All Tasks</option>
+        <option value="active">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+    </div>
+
+    <div class="task-form">
+      <h3>Add Task</h3>
+      <input type="text" id="taskTitle" placeholder="Task title *">
+      <input type="datetime-local" id="taskDue">
+      <textarea id="taskNotes" placeholder="Notes (optional)"></textarea>
+      <button onclick="addTask()">Save Task</button>
+    </div>
+
+    <div class="task-list" id="taskList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

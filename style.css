@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #fff;
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #161b22;
+    padding: 20px;
+    border-right: 1px solid #30363d;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.list-input {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.list-input input {
+    flex: 1;
+    padding: 6px;
+    border-radius: 6px 0 0 6px;
+    border: none;
+    outline: none;
+}
+
+.list-input button {
+    padding: 6px 12px;
+    border: none;
+    background: linear-gradient(90deg, #00d4ff, #6a5acd);
+    color: #fff;
+    cursor: pointer;
+    border-radius: 0 6px 6px 0;
+}
+
+.lists {
+    margin-top: 10px;
+}
+
+.list-item {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    cursor: pointer;
+    background: #1f2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-item.active {
+    background: #2563eb;
+}
+
+.list-item span {
+    flex: 1;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-header h2 {
+    margin: 0;
+}
+
+.task-form {
+    background: #161b22;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select,
+.task-form button {
+    width: 100%;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.task-form button {
+    background: #00d4ff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.task-list {
+    margin-top: 15px;
+}
+
+.task {
+    background: #1f2937;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-details {
+    flex: 1;
+}
+
+.task.completed .task-title {
+    text-decoration: line-through;
+    color: #bbb;
+}
+
+.task small {
+    display: block;
+    color: #aaa;
+}
+
+.task button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #2563eb;
+    color: #fff;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: #fff;
+}
+
+.complete-btn {
+    background: #16a34a;
+    color: #fff;
+}
+
+select.filter {
+    background: #1f2937;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+}
